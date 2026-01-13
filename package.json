@@ -29,7 +29,7 @@
     "client",
     "typescript"
   ],
-  "author": "",
+  "author": "Andrea Pollini <prof.andrea.pollini@gmail.com>",
   "license": "ISC",
   "devDependencies": {
     "@typescript-eslint/eslint-plugin": "^8.53.0",
