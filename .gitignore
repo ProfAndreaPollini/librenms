@@ -1,0 +1,14 @@
+# Node
+node_modules
+dist
+coverage
+.env
+
+# MacOS
+.DS_Store
+
+# IDEs
+.idea
+.vscode
+*.swp
+*.swo
